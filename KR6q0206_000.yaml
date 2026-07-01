@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0206/j/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 鄂州龍光達夫禪師雞肋集
+  edition:
+    short: j
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J29/J29nB225.xml
+    old_id: J29nB225
+hash: sha256:c114d9c80329da60879e93d5f5b2a3a1874e32c7727227079de65a7cca538f43
