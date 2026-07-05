@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0206_000.yaml, hash: 'sha256:c114d9c80329da60879e93d5f5b2a3a1874e32c7727227079de65a7cca538f43'}
-  - {seq: 1, filename: KR6q0206_001.yaml, hash: 'sha256:4381b1564c7fa160be59e8191c418c26384244db1cf0e287a1bceac3e44d9082'}
+  - {seq: 1, filename: KR6q0206_001.yaml, hash: 'sha256:5a5737f694d8ab28595601e7b290cec167d02a702ab0bbfab2c5969bfebb406f'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6q0206_001.markers.yaml, hash: 'sha256:ce361fb3524f93b692c080ac5685db3dd732eccd8f559f5fbee84ec476d7d535'}
+  - {seq: 0, role: markers, filename: assets/KR6q0206_000.markers.yaml, hash: 'sha256:477ed12a5ce6242f496794b2a641559115de0d895285e3b60fe605590a616c18'}
+  - {seq: 1, role: markers, filename: assets/KR6q0206_001.markers.yaml, hash: 'sha256:adfa28ef7f38e835939556c17ba8361ac55a48e730ba0b305554f69677c53361'}
 table_of_contents:
 - ref:
     seq: 1
@@ -1106,7 +1107,4 @@ table_of_contents:
   label: 涌泉老人哀詞
   type: mulu
   level: 1
-hash: sha256:24ff9d6fd37fffc8d1c9ca33986e9583b10352769b46eba0a57fb983f07cf164
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:676289d0ed8fe895fca82344e697f5563407c29c415fdab84325cffc3b133a11
