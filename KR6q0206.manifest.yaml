@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0206/v1
 canonical_location: https://kanripo.org/bkk/KR6q0206/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 鄂州龍光達夫禪師雞肋集
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0206_000.yaml, hash: 'sha256:c114d9c80329da60879e93d5f5b2a3a1874e32c7727227079de65a7cca538f43'}
-  - {seq: 1, filename: KR6q0206_001.yaml, hash: 'sha256:5a5737f694d8ab28595601e7b290cec167d02a702ab0bbfab2c5969bfebb406f'}
+  - {seq: 1, filename: KR6q0206_001.yaml, hash: 'sha256:e469812d8b73cb73e357c236ba55ad0fcbfa2bd4bda7cbabd4a78e00562b25c9'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6q0206_000.markers.yaml, hash: 'sha256:477ed12a5ce6242f496794b2a641559115de0d895285e3b60fe605590a616c18'}
-  - {seq: 1, role: markers, filename: assets/KR6q0206_001.markers.yaml, hash: 'sha256:adfa28ef7f38e835939556c17ba8361ac55a48e730ba0b305554f69677c53361'}
+  - {seq: 1, role: markers, filename: assets/KR6q0206_001.markers.yaml, hash: 'sha256:733436b4b8b1ade43b7a690dc93b5e0eadd29811b3ae49463d6ce92dc98f993d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -1107,4 +1107,7 @@ table_of_contents:
   label: 涌泉老人哀詞
   type: mulu
   level: 1
-hash: sha256:676289d0ed8fe895fca82344e697f5563407c29c415fdab84325cffc3b133a11
+hash: sha256:cc679e38374b0215514045adc0509784beaee37b0c49e98982068974faefcae8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
